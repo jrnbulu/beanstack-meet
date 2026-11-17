@@ -1,0 +1,17 @@
+{
+  "name": "beanstack-meet",
+  "private": true,
+  "description": "Reusable video meetings: a React call kit and a meeting service on LiveKit.",
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
